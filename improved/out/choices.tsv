@@ -1,0 +1,19 @@
+choice	default	alternative	place in the paper
+period of the pairs	first ASEC year 2016 to 2020	second year 2016 to 2021	Data section ("2016-2021"); Table 3 ("5 years" each period, N add up)
+linking	same CPSIDP in consecutive ASEC years; CPSIDP 0 and ASECFLAG 2 dropped	none	Data section (IPUMS linkage of Flood et al.)
+labor income	INCWAGE + INCBUS + INCFARM	INCWAGE only	Data section; self-employed in the sample (Method section)
+hourly wage	labor income / (UHRSWORKLY x WKSWORK1), times CPI99	none	Data section; Table 2 note ("real US$")
+working individuals	positive hourly wage in both years; no age bound; no trimming	age bounds	Method section ("sample of working individuals")
+dependent variable	ln w(t) - ln w(t-1)	none	Method section; Table 2 note
+occupation of t-1 and switch	OCC10LY (longest job of the income year)	OCC2010 (current job)	Data and Method sections
+industry and class of worker	INDLY and CLASSWLY of t-1	current-job variables	Method section
+industry groups	52 groups read from a file (ind, group)	none	Method section ("52 major industry dummies")
+SOC to ASEC occupation	mean weighted by BLS May 2018 employment	unweighted	Data section
+standardization	over individuals of the estimation sample	over occupations	Data section ("We standardize the exposure scores")
+wage splines	10 linear pieces of the real hourly wage of t-1, knots at deciles	splines of the log wage	Method section ("10 splines")
+2-digit occupation dummies	first two digits of the SOC code of the t-1 occupation	first two digits of the ASEC occupation code (not built)	Method section ("2-digit level of the occupation codes provided in t-1")
+occupation-level controls	read from one file; share of women from the microdata	built from O*NET and BLS (not done)	Method section
+race and education groups	White, Black, Asian, other; less than high school, high school, some college, college	none	Table 1 and Table 2 rows
+weights	none	ASECWT	no weight stated for the regressions
+standard errors	clustered by the t-1 occupation, small-sample correction as Stata	none	Table 2 note
+missing values	listwise deletion: a pair with a blank in any control (industry group, occupation-level control) is dropped; occupations with no exposure score are dropped	none	Table 2 text (models 2 to 4 are larger because they keep rows with missing occupation-level or industry variables)

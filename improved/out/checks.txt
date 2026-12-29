@@ -1,0 +1,12 @@
+Checks of the build of study 1911 (all on made-up files; nothing ran on the authors' data). Clock: Mon Dec 28 22:09:14 PST 2026
+T0 default: passed: coef 0.0322 (truth 0.0300, SE 0.0037), AI x switch -0.0325 (truth -0.0350, SE 0.0044), N 54819 (truth 54819)
+T2 occupation exposure against the generator: passed: 435 occupations, largest gap 4.44e-16
+T1 weighted mean: passed: 0.7500 against 0.7500
+P1 exposure merged on the occupation of year t: caught (T0 fails, T2 passes): coef 0.0320 (truth 0.0300, SE 0.0036), AI x switch -0.0281 (truth -0.0350, SE 0.0049), N 54275 (truth 54819); 435 occupations, largest gap 4.44e-16
+P2 unweighted mean of SOC scores: caught (T0 passes, T2 fails): coef 0.0289 (truth 0.0300, SE 0.0040), AI x switch -0.0277 (truth -0.0350, SE 0.0047), N 54819 (truth 54819); 435 occupations, largest gap 9.14e-01
+P3 period by the second year: caught (T0 fails, T2 passes): coef 0.0284 (truth 0.0300, SE 0.0035), AI x switch -0.0357 (truth -0.0350, SE 0.0042), N 65879 (truth 54819); 435 occupations, largest gap 4.44e-16
+P4 wage change reversed: caught (T0 fails, T2 passes): coef -0.0322 (truth 0.0300, SE 0.0037), AI x switch 0.0325 (truth -0.0350, SE 0.0044), N 54819 (truth 54819); 435 occupations, largest gap 4.44e-16
+ALL TESTS PASSED
+Clean copy: code and tests copied to a new temporary folder, made-up files made again (same sha256 of cps_asec.csv), tests run again: output identical (cmp).
+Missing inputs: run_all.py stops with the list of the six files it needs: passed.
+Main number against its target: not computed (the IPUMS-CPS extract needs a sign-in; Webb's raw SOC scores and the BLS May 2018 file were not obtained). Target 0.0268 (SE 0.0115, N 58,394).

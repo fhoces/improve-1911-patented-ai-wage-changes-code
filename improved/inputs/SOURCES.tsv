@@ -1,0 +1,7 @@
+file	address	date	sha256	note
+cps_asec.csv	https://cps.ipums.org/cps/ (ASEC 2016 to 2021 extract)	not obtained		needs an IPUMS account (sign-in)
+webb_soc.csv	https://www.michaelwebb.co/ (data link http://eepurl.com/gxo4zr)	not obtained		raw SOC-level scores; the link opens a sign-up form; the public occ1990dd percentile file is not the input the paper describes
+occ_soc_crosswalk.csv	Census Bureau occupation code lists (census.gov)	not obtained		ASEC occupation code to SOC; the paper does not name the crosswalk
+oes_may2018.csv	https://www.bls.gov/oes/ (May 2018 national file)	not obtained		bls.gov refuses scripted downloads; a browser download is needed
+occ_controls.csv	BLS 2018 (wages, self-employment, entry education); Blinder and Krueger (2013); O*NET	not obtained		occupation-level controls, not built here
+ind_groups.csv	Census Bureau industry code list, 52 groups	not obtained		grouping not named in the paper
