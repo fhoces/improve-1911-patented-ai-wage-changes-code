@@ -5,8 +5,8 @@
 | Study | How Are Patented AI, Software and Robot Technologies Related to Wage Changes in the United States? |
 | Authors | Frank M. Fossen, Daniel Samaan and Alina Sorgner, 2022 |
 | Version used | Frontiers in Artificial Intelligence 5:869282 (2022), https://doi.org/10.3389/frai.2022.869282 |
-| Census score before | 3 of 7: method described with no materials; the sources are public, the authors published nothing |
-| Census score after | 4 of 7: code written from the paper, tested on made-up survey files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described with no materials; the sources are public, the authors published nothing |
+| Census score after | 3 of 6: code written from the paper, tested on made-up survey files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.14 dollars at API list prices: 1.88 for the searches, the code and its checks and 2.26 for the second check and this repository |
